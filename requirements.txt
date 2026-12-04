@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+mcp<2
+langchain-ollama
+langchain-core
+pydantic

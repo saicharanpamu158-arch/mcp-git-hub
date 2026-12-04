@@ -1,0 +1,9 @@
+pip install fastapi
+pip install uvicorn
+pip install mcp
+pip install langchain-ollama
+pip install langchain-core
+pip install streamlit
+pip install requests
+pip install python-dotenv
+pip install pydantic

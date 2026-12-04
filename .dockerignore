@@ -1,0 +1,6 @@
+#This prevents unnecessary files and environment secrets from being included in the Docker build.
+.venv
+__pycache__/
+*.pyc
+.env
+.git
